@@ -1,0 +1,1215 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>CEPREC — Questionnaire (Sleek)</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app" id="surveyForm">
+      <header class="top">
+        <div class="logo-placeholder" id="logoPlaceholder">
+          <img src="./logo.png" />
+        </div>
+        <div>
+          <h1>CEPREC WORK PACKAGE 6 - Questionnaire</h1>
+          <p class="muted">
+            Consumer Behaviour And Adoption of Renewable Microgrid Technologies
+            In Africa.
+          </p>
+        </div>
+        <div
+          style="
+            margin-left: auto;
+            display: flex;
+            gap: 12px;
+            align-items: center;
+          "
+        >
+          <label
+            class="muted"
+            style="display: flex; gap: 8px; align-items: center"
+          >
+            <input type="checkbox" id="lockBack" checked /> Disable Back
+          </label>
+        </div>
+      </header>
+
+      <main class="stage" id="stage">
+        <section class="page active" data-step="0" id="page-0">
+          <div class="page-header">
+            <div class="section-title">
+              <div class="header-color">
+                <strong>ENUMERATOR INFORMATION</strong>
+              </div>
+            </div>
+            <div class="small">Page 1 of 7</div>
+          </div>
+
+          <p class="muted">
+            Good day,<br /><br />My name is __________. <br /><br />We are
+            researchers from the University of Lagos, Akoka, Yaba, Lagos,
+            working with colleagues from six African countries and the United
+            Kingdom on the adoption of renewable microgrid technologies
+            inAfrica. <br /><br />In Nigeria, the project is led by the Circular
+            Economy Powered Renewable Energy Centre (CEPREC), represented by the
+            University of Lagos. Renewable energy currently accounts for about
+            21% of Nigeria’s electricity use, with recent declines as households
+            faced lower incomes and rising unemployment. Solar and wind power
+            make only a negligible contribution.
+          </p>
+          <button id="cls">
+            <svg
+              id="toggleIcon"
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="none"
+              stroke="#294739"
+              stroke-width="1.5"
+            >
+              <path
+                d="M7 10L12 15L17 10"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <p id="para" class="muted hidden">
+            CEPREC aims to understand consumer preferences for renewable
+            solutions powered by second-hand electric vehicle batteries,
+            alongside small solar, hydro, and wind installations. These circular
+            microgrids can improve electricity access and reduce dependence on
+            the national grid. <br /><br />Your participation will provide
+            evidence for policymakers to support Nigeria’s energy transition.
+            There are no known physical risks. Participation is voluntary, and
+            you may skip questions or withdraw at any time without consequence.
+            <br /><br />The questionnaire will take about 20 minutes. All
+            responses are anonymous, strictly confidential, and used only for
+            research. Results may be published in academic journals or presented
+            at conferences in the UK and internationally. <br /><br />For more
+            information, contact Prof. Muyiwa Oyinlola at
+            muyiwa.oyinlola@dmu.ac.uk. <br /><br />By clicking “Next”, you
+            confirm that you have understood the above information and that you
+            consent to taking part in this survey.
+          </p>
+
+          <div class="content">
+            <div class="divider"></div>
+            <fieldset>
+              <legend>Enumerator Controls (not shown to participant)</legend>
+              <div class="row">
+                <div>
+                  <label for="enumId" class="req">Enumerator Name</label>
+                  <input id="enumId" name="enumId" type="text" required />
+                </div>
+                <div>
+                  <label for="location">Interview Location</label>
+                  <input
+                    id="location"
+                    name="location"
+                    type="text"
+                    placeholder="LGA/Community"
+                  />
+                </div>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="page-footer">
+            <div class="progress">
+              <div class="bar" id="progressBar" style="width: 4%"></div>
+            </div>
+            <div class="controls">
+              <button class="btn ghost" id="introBack" disabled>Back</button>
+              <button class="btn primary" id="introNext">Next</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="page" data-step="1" id="page-1">
+          <div class="page-header">
+            <div class="section-title">
+              <div class="header-color">
+                <strong>INTRODUCTION & CONSENT</strong>
+              </div>
+            </div>
+            <div class="small">Page 2 of 7</div>
+          </div>
+
+          <div class="content">
+            <fieldset>
+              <legend class="req">
+                0.1 I understand participation is voluntary
+              </legend>
+              <label
+                ><input
+                  type="radio"
+                  name="consent_voluntary"
+                  value="Yes"
+                  required
+                />
+                YES</label
+              >
+              <label
+                ><input type="radio" name="consent_voluntary" value="No" />
+                NO</label
+              >
+            </fieldset>
+
+            <fieldset>
+              <legend class="req">
+                0.2 Based on the above, I agree to take part
+              </legend>
+              <label
+                ><input
+                  type="radio"
+                  name="consent_agree"
+                  value="Yes"
+                  required
+                />
+                YES</label
+              >
+              <label
+                ><input type="radio" name="consent_agree" value="No" />
+                NO</label
+              >
+            </fieldset>
+          </div>
+
+          <div class="page-footer">
+            <div class="progress">
+              <div class="bar" id="progressBar1" style="width: 8%"></div>
+            </div>
+            <div class="controls">
+              <button class="btn ghost" id="sec1Back">Back</button>
+              <button class="btn primary" id="sec1Next">Next</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="page" data-step="2" id="page-2">
+          <div class="page-header">
+            <div class="section-title">
+              <div class="header-color">
+                <strong>SECTION 2: SOCIO-DEMOGRAPHIC</strong>
+              </div>
+            </div>
+            <div class="small">Page 3 of 7</div>
+          </div>
+
+          <div class="content">
+            <div class="grid grid-2">
+              <div>
+                <label class="req">1.1 Are you the head of household?</label>
+                <fieldset>
+                  <label
+                    ><input type="radio" name="hh_head" value="Yes" required />
+                    Yes</label
+                  >
+                  <label
+                    ><input type="radio" name="hh_head" value="No" /> No</label
+                  >
+                </fieldset>
+              </div>
+
+              <div>
+                <label class="req">1.2 Age of head of household</label>
+                <select class="range" name="hh_age_band" required>
+                  <option style="color: #294739" value="">
+                    Select age range…
+                  </option>
+                  <option>18-24</option>
+                  <option>25-31</option>
+                  <option>32-38</option>
+                  <option>39-44</option>
+                  <option>45-51</option>
+                  <option>52-58</option>
+                  <option>59 and above</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="req">1.3 Gender of head of household</label>
+                <select class="range" name="hh_gender" required>
+                  <option value="">Select…</option>
+                  <option>Male</option>
+                  <option>Female</option>
+                  <option>Other</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="req">1.4 Ethnicity of head of household</label>
+                <select
+                  class="range"
+                  id="hh_ethnicity"
+                  name="hh_ethnicity"
+                  required
+                >
+                  <option value="">Select…</option>
+                  <option>Hausa</option>
+                  <option>Yoruba</option>
+                  <option>Igbo</option>
+                  <option>Fulani</option>
+                  <option>Tiv</option>
+                  <option>Kanuri</option>
+                  <option>Ibibio</option>
+                  <option>Ijaw</option>
+                  <option value="Other">Other</option>
+                </select>
+                <input
+                  id="hh_ethnicity_other"
+                  class="hidden"
+                  type="text"
+                  name="hh_ethnicity_other"
+                  placeholder="If other, specify"
+                />
+              </div>
+
+              <div>
+                <label class="req">1.5 Housing status</label>
+                <select class="range" name="housing" required>
+                  <option value="">Select…</option>
+                  <option>Owner</option>
+                  <option>Renter</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="req">1.6 Highest level of education</label>
+                <select class="range" name="education" required>
+                  <option value="">Select…</option>
+                  <option>Primary school</option>
+                  <option>Junior Secondary School</option>
+                  <option>Senior Secondary School</option>
+                  <option>Tertiary education (Bachelor’s degree only)</option>
+                  <option>
+                    Tertiary education (Master’s degree and above)
+                  </option>
+                  <option>Non-formal education</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="req">1.7 Nature of employment (head)</label>
+                <select
+                  class="range"
+                  id="employment"
+                  name="employment"
+                  required
+                >
+                  <option value="">Select…</option>
+                  <option>Formal Employment (office work)</option>
+                  <option>Informal Employment (self-employment)</option>
+                  <option value="Other">Other</option>
+                </select>
+                <input
+                  id="employment_other"
+                  class="hidden"
+                  type="text"
+                  name="employment_other"
+                  placeholder="If other, specify"
+                />
+              </div>
+
+              <div>
+                <label class="req">1.8 Working hours (head)</label>
+                <select
+                  class="range"
+                  id="work_hours"
+                  name="work_hours"
+                  required
+                >
+                  <option value="">Select…</option>
+                  <option>Full-time (over 35 hours per week)</option>
+                  <option>Part-time (under 35 hours per week)</option>
+                  <option value="Other">Other</option>
+                </select>
+                <input
+                  id="work_hours_other"
+                  class="hidden"
+                  type="text"
+                  name="work_hours_other"
+                  placeholder="If other, specify"
+                />
+              </div>
+
+              <div>
+                <label class="req">1.9 Total household members</label>
+                <input type="number" name="hh_total" min="1" required />
+              </div>
+
+              <div>
+                <label>1.10 Children (under 12)</label>
+                <input type="number" name="hh_children_u12" min="0" />
+              </div>
+
+              <div>
+                <label>1.11 Teenagers (13–19)</label>
+                <input type="number" name="hh_teens_13_19" min="0" />
+              </div>
+
+              <div>
+                <label>1.12 Children/teens attending school</label>
+                <input type="number" name="hh_school_attending" min="0" />
+              </div>
+
+              <div>
+                <label class="req"
+                  >1.13 Average monthly household income (₦)</label
+                >
+                <select class="range" name="income_band" required>
+                  <option value="">Select…</option>
+                  <option>Less than ₦30,000</option>
+                  <option>₦30,001 - ₦65,000</option>
+                  <option>₦65,001 - ₦100,000</option>
+                  <option>₦100,001 - ₦200,000</option>
+                  <option>Over ₦200,000</option>
+                  <option>Don’t know/do not want to answer</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="page-footer">
+            <div class="progress">
+              <div class="bar" id="progressBar2" style="width: 24%"></div>
+            </div>
+            <div class="controls">
+              <button class="btn ghost" id="sec2Back">Back</button>
+              <button class="btn primary" id="sec2Next">Next</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="page" data-step="3" id="page-3">
+          <div class="page-header">
+            <div class="section-title">
+              <div class="header-color">
+                <strong>SECTION 3: HOUSEHOLD ENERGY CONSUMPTION</strong>
+                
+              </div>
+            </div>
+            <div class="small">Page 4 of 7</div>
+          </div>
+
+          <div class="content">
+            <div class="grid grid-2">
+              <fieldset>
+                <legend class="req">2.1 Do you have electricity access?</legend>
+                <label
+                  ><input
+                    type="radio"
+                    name="elec_access"
+                    value="Yes"
+                    required
+                  />
+                  Yes</label
+                >
+                <label
+                  ><input type="radio" name="elec_access" value="No" />
+                  No</label
+                >
+              </fieldset>
+
+              <div>
+                <label class="req">2.2 Primary source of energy</label>
+                <select
+                  class="range"
+                  id="primary_energy"
+                  name="primary_energy"
+                  required
+                >
+                  <option value="">Select…</option>
+                  <option>Firewood (firewood, sawdust)</option>
+                  <option>Kerosene</option>
+                  <option>Charcoal</option>
+                  <option>Agriculture residue and waste</option>
+                  <option>Liquefied petroleum gas (LPG)</option>
+                  <option>Electricity (National Grid)</option>
+                  <option>Electricity (Diesel Generators)</option>
+                  <option>Electricity (Solar/Hydro/Wind)</option>
+                  <option value="Other">Other</option>
+                </select>
+                <input
+                  id="primary_energy_other"
+                  class="hidden"
+                  type="text"
+                  name="primary_energy_other"
+                  placeholder="If other, specify"
+                />
+              </div>
+
+              <div>
+                <label class="req">2.3 Other energy sources (select all)</label>
+                <div>
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="other_energy"
+                      value="Fuelwood (firewood)"
+                    />
+                    Fuelwood (firewood)</label
+                  ><br />
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="other_energy"
+                      value="Kerosene"
+                    />
+                    Kerosene</label
+                  ><br />
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="other_energy"
+                      value="Charcoal"
+                    />
+                    Charcoal</label
+                  ><br />
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="other_energy"
+                      value="Agriculture residue and waste"
+                    />
+                    Agriculture residue and waste</label
+                  ><br />
+                  <label
+                    ><input type="checkbox" name="other_energy" value="LPG" />
+                    LPG</label
+                  ><br />
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="other_energy"
+                      value="Electricity (National Grid)"
+                    />
+                    Electricity (National Grid)</label
+                  ><br />
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="other_energy"
+                      value="Electricity (Petrol or Diesel Generators)"
+                    />
+                    Electricity (Petrol/Diesel Generators)</label
+                  ><br />
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="other_energy"
+                      value="Electricity (Solar/Hydro/Wind)"
+                    />
+                    Electricity (Solar/Hydro/Wind)</label
+                  ><br />
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="other_energy"
+                      value="No other energy sources"
+                    />
+                    No other energy sources</label
+                  ><br />
+                </div>
+              </div>
+
+              <div>
+                <label class="req">2.4 Hours per day from primary source</label>
+                <input
+                  type="number"
+                  name="primary_hours"
+                  min="0"
+                  max="24"
+                  required
+                />
+              </div>
+
+              <div>
+                <label>2.5 Appliances used (select all)</label>
+                <div id="appliances_list">
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="appliances"
+                      value="Fans and Coolers"
+                    />
+                    Fans and Coolers</label
+                  ><br />
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="appliances"
+                      value="Air Conditioner"
+                    />
+                    Air Conditioner</label
+                  ><br />
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="appliances"
+                      value="Light bulbs"
+                    />
+                    Light bulbs</label
+                  ><br />
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="appliances"
+                      value="Refrigerators"
+                    />
+                    Refrigerators</label
+                  ><br />
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="appliances"
+                      value="Freezers"
+                    />
+                    Freezers</label
+                  ><br />
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="appliances"
+                      value="Dish Washers"
+                    />
+                    Dish Washers</label
+                  ><br />
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="appliances"
+                      value="Cooking utensils"
+                    />
+                    Cooking utensils</label
+                  ><br />
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="appliances"
+                      value="Kettle (electric)"
+                    />
+                    Kettle (electric)</label
+                  ><br />
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="appliances"
+                      value="Boiling ring"
+                    />
+                    Boiling ring</label
+                  ><br />
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="appliances"
+                      value="Pressure Cookers"
+                    />
+                    Pressure Cookers</label
+                  ><br />
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="appliances"
+                      value="Washing Machine"
+                    />
+                    Washing Machine</label
+                  ><br />
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="appliances"
+                      value="Laptops and Computers"
+                    />
+                    Laptops and Computers</label
+                  ><br />
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="appliances"
+                      value="Mobile Phone chargers"
+                    />
+                    Mobile Phone chargers</label
+                  ><br />
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="appliances"
+                      value="Television"
+                    />
+                    Television</label
+                  ><br />
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="appliances"
+                      value="Electric Pressing Iron"
+                    />
+                    Electric Pressing Iron</label
+                  ><br />
+                  <label
+                    ><input
+                      type="checkbox"
+                      id="appliance_other_cb"
+                      name="appliances"
+                      value="Other"
+                    />
+                    Other</label
+                  >
+                  <input
+                    id="appliances_other"
+                    class="hidden"
+                    type="text"
+                    name="appliances_other"
+                    placeholder="If other, specify"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-top: 14px" class="cardless">
+              <h3 style="margin: 0 0 8px">
+                2.6 How frequently do you use these appliances per week?
+              </h3>
+              <div class="small">Select one per row.</div>
+              <div id="freqTable" style="margin-top: 8px"></div>
+            </div>
+
+            <div style="margin-top: 14px" class="cardless">
+              <h3 style="margin: 0 0 8px">
+                2.7 When do you usually use these appliances during the day?
+              </h3>
+              <div class="small">Select all that apply per row.</div>
+              <div id="todTable" style="margin-top: 8px"></div>
+            </div>
+
+            <div class="grid grid-2" style="margin-top: 12px">
+              <fieldset>
+                <legend class="req">
+                  2.8 Do you have sufficient electricity to meet your daily
+                  needs?
+                </legend>
+                <label
+                  ><input
+                    type="radio"
+                    name="sufficient_electricity"
+                    value="Yes"
+                    required
+                  />
+                  Yes</label
+                >
+                <label
+                  ><input
+                    type="radio"
+                    name="sufficient_electricity"
+                    value="No"
+                  />
+                  No</label
+                >
+              </fieldset>
+
+              <div id="outage_block" class="hidden">
+                <label
+                  >2.9 How often have you lost access to electricity in the past
+                  week?</label
+                >
+                <select class="range" name="outage_freq">
+                  <option value="">Select…</option>
+                  <option>More than once a day</option>
+                  <option>Once a day</option>
+                  <option>4-6 times a week</option>
+                  <option>2-3 times a week</option>
+                  <option>Once a week</option>
+                  <option>Never</option>
+                </select>
+
+                <label style="margin-top: 8px"
+                  >2.10 In a day, how long did you not have access to
+                  electricity?</label
+                >
+                <select class="range" name="outage_duration">
+                  <option value="">Select…</option>
+                  <option>Less than 1 hour</option>
+                  <option>Between 1-3 hours inclusive</option>
+                  <option>Between 3-6 hours inclusive</option>
+                  <option>Between 6-12 hours inclusive</option>
+                  <option>More than 12 hours</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-2" style="margin-top: 12px">
+              <fieldset>
+                <legend class="req">
+                  2.11 Would you be willing to try alternative sources of
+                  electricity?
+                </legend>
+                <label
+                  ><input
+                    type="radio"
+                    name="willing_alt"
+                    value="Yes"
+                    required
+                  />
+                  Yes</label
+                >
+                <label
+                  ><input type="radio" name="willing_alt" value="No" />
+                  No</label
+                >
+              </fieldset>
+
+              <fieldset>
+                <legend class="req">
+                  2.12 Do you have access to a Microgrid or a Minigrid?
+                </legend>
+                <label
+                  ><input
+                    type="radio"
+                    name="has_microgrid"
+                    value="Yes"
+                    required
+                  />
+                  Yes</label
+                >
+                <label
+                  ><input type="radio" name="has_microgrid" value="No" />
+                  No</label
+                >
+                <div
+                  id="microgrid_hours_wrap"
+                  class="hidden"
+                  style="margin-top: 8px"
+                >
+                  <label
+                    >2.13 Hours per day consumed from micro/mini grid</label
+                  >
+                  <input
+                    type="number"
+                    name="microgrid_hours"
+                    min="0"
+                    max="24"
+                  />
+                </div>
+              </fieldset>
+
+              <div>
+                <label
+                  >2.14 Average amount spent on electricity per month (₦)</label
+                >
+                <input type="number" name="electricity_spend" min="0" />
+              </div>
+
+              <div>
+                <label class="req"
+                  >2.15 Monthly income spent on electricity</label
+                >
+                <select class="range" name="electricity_spend_band" required>
+                  <option value="">Select…</option>
+                  <option>Less than ₦5,000</option>
+                  <option>₦5,001 – ₦10,000</option>
+                  <option>₦10,001 – ₦20,000</option>
+                  <option>₦20,001 – ₦40,000</option>
+                  <option>₦40,001 – ₦80,000</option>
+                  <option>Over ₦80,000</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-2" style="margin-top: 12px">
+              <fieldset>
+                <legend class="req">
+                  2.16 Are you happy with the amount you spend on energy?
+                </legend>
+                <label
+                  ><input
+                    type="radio"
+                    name="happy_spend"
+                    value="Yes"
+                    required
+                  />
+                  Yes</label
+                >
+                <label
+                  ><input type="radio" name="happy_spend" value="No" />
+                  No</label
+                >
+              </fieldset>
+
+              <div>
+                <label class="req"
+                  >2.17 Community view of renewable energy vs
+                  kerosene/diesel</label
+                >
+                <select class="range" name="community_view" required>
+                  <option value="">Select…</option>
+                  <option>Much better</option>
+                  <option>Slightly better</option>
+                  <option>Same</option>
+                  <option>Worse</option>
+                  <option>Don’t know</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="req"
+                  >2.18 Local traditions toward renewable microgrids</label
+                >
+                <select class="range" name="traditions_view" required>
+                  <option value="">Select…</option>
+                  <option>Strongly discouraged</option>
+                  <option>Somewhat discouraged</option>
+                  <option>Neutral</option>
+                  <option>Somewhat encourage</option>
+                  <option>Strongly encourage</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="page-footer">
+            <div class="progress">
+              <div class="bar" id="progressBar3" style="width: 40%"></div>
+            </div>
+            <div class="controls">
+              <button class="btn ghost" id="sec3Back">Back</button>
+              <button class="btn primary" id="sec3Next">Next</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="page" data-step="4" id="page-4">
+          <div class="page-header">
+            <div class="section-title">
+              <div class="header-color">
+                <strong
+                  >SECTION 4: SCRAMBLED SENTENCE EXERCISE (PRIMING)</strong
+                >
+                
+              </div>
+            </div>
+            <div class="small">Page 5 of 7</div>
+          </div>
+
+          <div class="content">
+            <div
+              style="
+                display: flex;
+                gap: 12px;
+                align-items: center;
+                flex-wrap: wrap;
+              "
+            >
+              <div style="flex: 1; min-width: 220px">
+                <label>3.1 Enumerator segment</label>
+                <select
+                  class="range"
+                  id="segmentSelect"
+                  name="enumerator_segment"
+                  required
+                >
+                  <option value="">Select segment</option>
+                  <option value="1">
+                    Segment 1 — NO priming (skip this section)
+                  </option>
+                  <option value="2">Segment 2 — Neutral priming</option>
+                  <option value="3">Segment 3 — Honesty priming</option>
+                </select>
+              </div>
+
+              <div style="flex: 1; min-width: 260px">
+                <label>3.2 Action</label>
+                <div style="display: flex; gap: 8px">
+                  <button class="btn" id="randomizeBtn">
+                    Randomize 3 questions
+                  </button>
+                  <button class="btn ghost" id="autoAssignBtn">
+                    Auto-assign segment (random)
+                  </button>
+                </div>
+                <div class="small" style="margin-top: 6px">
+                  Auto-assign chooses segment 1/2/3 randomly — useful to
+                  balance.
+                </div>
+              </div>
+            </div>
+
+            <div id="primingArea" class="hidden" style="margin-top: 12px">
+              <div class="small">
+                Ask the participant to make one sentence from each group of
+                words. Record their answer below.
+              </div>
+              <div id="primingQuestions" style="margin-top: 8px"></div>
+            </div>
+
+            <input type="hidden" name="prime_segment" id="prime_segment" />
+            <input
+              type="hidden"
+              name="prime_shown_keys"
+              id="prime_shown_keys"
+            />
+          </div>
+
+          <div class="page-footer">
+            <div class="progress">
+              <div class="bar" id="progressBar4" style="width: 56%"></div>
+            </div>
+            <div class="controls">
+              <button class="btn ghost" id="sec4Back">Back</button>
+              <button class="btn primary" id="sec4Next">Next</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="page" data-step="5" id="page-5">
+          <div class="page-header">
+            <div class="section-title">
+              <div class="header-color">
+                <strong>SECTION 5: CHOICE EXPERIMENT</strong>
+              </div>
+            </div>
+            <div class="small">Page 6 of 7</div>
+          </div>
+
+          <div class="content">
+            <div id="choicesWrap"></div>
+
+            <fieldset style="margin-top: 8px">
+              <legend class="req">
+                4.9 Attendance at FREE 3-hour info session on circular
+                microgrids?
+              </legend>
+              <label
+                ><input type="radio" name="info_session" value="Yes" required />
+                Yes</label
+              >
+              <label
+                ><input type="radio" name="info_session" value="No" /> No</label
+              >
+            </fieldset>
+          </div>
+
+          <div class="page-footer">
+            <div class="progress">
+              <div class="bar" id="progressBar5" style="width: 72%"></div>
+            </div>
+            <div class="controls">
+              <button class="btn ghost" id="sec5Back">Back</button>
+              <button class="btn primary" id="sec5Next">Next</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="page" data-step="6" id="page-6">
+          <div class="page-header">
+            <div class="section-title">
+              <div class="header-color">
+                <strong>SECTION 6: CONSUMER ATTITUDES & BELIEFS</strong>
+                <div class="section-meta">Likert scale</div>
+              </div>
+            </div>
+            <div class="small">Page 7 of 7</div>
+          </div>
+
+          <div class="content">
+            <p class="small muted">
+              Scale: 1 = Strongly disagree ... 5 = Strongly agree
+            </p>
+            <div id="likertWrap" style="margin-top: 8px"></div>
+
+            <div style="margin-top: 12px" class="grid grid-2">
+              <fieldset>
+                <legend class="req">
+                  5.10 Have you read/heard of government policies or incentives
+                  for renewable energy?
+                </legend>
+                <label
+                  ><input
+                    type="radio"
+                    name="govt_policies"
+                    value="Yes"
+                    required
+                  />
+                  Yes</label
+                >
+                <label
+                  ><input type="radio" name="govt_policies" value="No" />
+                  No</label
+                >
+              </fieldset>
+
+              <div>
+                <label>5.10.1 Channels heard from (select all)</label>
+                <div>
+                  <label
+                    ><input type="checkbox" name="channels" value="TV" />
+                    TV</label
+                  >
+                  <label
+                    ><input type="checkbox" name="channels" value="Radio" />
+                    Radio</label
+                  >
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="channels"
+                      value="Market places"
+                    />
+                    Market places</label
+                  >
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="channels"
+                      value="Social media"
+                    />
+                    Social media</label
+                  >
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="channels"
+                      value="Community meetings"
+                    />
+                    Community meetings</label
+                  >
+                  <label
+                    ><input
+                      type="checkbox"
+                      name="channels"
+                      value="Word of mouth"
+                    />
+                    Word of mouth</label
+                  >
+                  <label
+                    ><input
+                      type="checkbox"
+                      id="channels_other_cb"
+                      name="channels"
+                      value="Other"
+                    />
+                    Other</label
+                  >
+                  <input
+                    id="channels_other"
+                    class="hidden"
+                    type="text"
+                    name="channels_other"
+                    placeholder="If other, specify"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label class="req"
+                  >5.11 Incentive most encouraging to switch</label
+                >
+                <select class="range" name="best_incentive" required>
+                  <option value="">Select…</option>
+                  <option>Up-front grant/subsidy</option>
+                  <option>Reduced import duties</option>
+                  <option>Low-interest financing</option>
+                  <option>Tax credits or rebates</option>
+                  <option>Net-metering for excess generation</option>
+                </select>
+              </div>
+
+              <fieldset>
+                <legend class="req">
+                  5.13 Applied/benefited from government-led renewable program?
+                </legend>
+                <label
+                  ><input
+                    type="radio"
+                    name="benefited_program"
+                    value="Yes"
+                    required
+                  />
+                  Yes</label
+                >
+                <label
+                  ><input type="radio" name="benefited_program" value="No" />
+                  No</label
+                >
+                <div
+                  id="program_experience_wrap"
+                  class="hidden"
+                  style="margin-top: 8px"
+                >
+                  <label>5.13.1 If yes, describe experience</label>
+                  <textarea
+                    name="program_experience"
+                    placeholder="Describe…"
+                  ></textarea>
+                </div>
+              </fieldset>
+
+              <div>
+                <label
+                  >5.14 Additional information/support needed from
+                  government/utilities</label
+                >
+                <textarea
+                  name="govt_support_needed"
+                  placeholder="List items…"
+                ></textarea>
+              </div>
+            </div>
+          </div>
+
+          <div class="page-footer">
+            <div class="progress">
+              <div class="bar" id="progressBar7" style="width: 88%"></div>
+            </div>
+            <div class="controls">
+              <button class="btn ghost" id="sec6Back">Back</button>
+              <button class="btn primary" id="submitBtn">Submit</button>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <div
+        id="success"
+        class="hidden"
+        style="
+          margin-top: 18px;
+          padding: 18px;
+          border-radius: 12px;
+          background: linear-gradient(
+            180deg,
+            rgba(34, 197, 94, 0.08),
+            rgba(34, 197, 94, 0.03)
+          );
+          border: 1px solid rgba(34, 197, 94, 0.12);
+        "
+      >
+        <strong>✅ Submitted</strong> — Thank you, responses have been recorded.
+        You may close this page.
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+    <script>
+      document
+        .getElementById("surveyForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          const formData = new FormData(this);
+          let obj = {};
+          formData.forEach((value, key) => (obj[key] = value));
+          obj["_submitted_at"] = new Date().toISOString();
+          submitForm(obj); 
+        });
+    </script>
+  </body>
+</html>
